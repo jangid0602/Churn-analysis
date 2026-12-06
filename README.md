@@ -42,4 +42,4 @@ Our framework uses the following components:
 
 # Report Snapshot (Power BI Desktop)
 
-![Report Snapshot](C:\Users\User\OneDrive\Desktop\Telecom churn analysis\Churn Analysis Overview.png)
+![Report Snapshot](Churn Analysis Overview.png)
